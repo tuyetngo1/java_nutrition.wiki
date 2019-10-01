@@ -48,6 +48,7 @@
 
 # Project Information
 - [Deciding on an Idea / Pre-Planning](https://github.com/tuyetngo1/java_nutrition/wiki/Deciding-on-an-Idea)
+- [Final Project Goals (Makers)](https://github.com/makersacademy/course/blob/master/final_projects/project_criteria.md)
 - [Kick Off](https://github.com/tuyetngo1/java_nutrition/wiki/Kick-Off)
 - [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 

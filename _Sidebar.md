@@ -53,7 +53,7 @@
 - [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 
 # Team Tools
-- Pairer
+- [Pairer](https://www.randomlists.com/team-generator?grp=2&items=Eloise%0ATuyet%0ANatalie%0AParisa)
 - [Trello](https://trello.com/b/yakCD2VH/girl-gang-java-nutrition)
 
 # Team Workflow

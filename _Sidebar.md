@@ -60,6 +60,7 @@
 # Team Workflow
 - Code Reviews
 - Retros
+  - [Retro #1 (01-10-09)](https://github.com/tuyetngo1/java_nutrition/wiki/Retro-%231-(01-10-2019))
 - Sprints
   - [Sprint #1 (31-09-2019-to-01-10-2019)](https://github.com/tuyetngo1/java_nutrition/wiki/Sprint-%231---(31-09-2019-to-01-10-2019))
 

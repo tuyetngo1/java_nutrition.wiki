@@ -12,3 +12,7 @@ ACTION: Determine these before the start of your project
 - **DEADLINE #1**: MVP should be done by Wednesday - have 1+ weeks to iterate on it
 
 - **IMPORTANT DATE**: Code freeze - next Wednesday
+
+# Your goals 
+
+![Imgur](https://i.imgur.com/Z6FjehFl.jpg)

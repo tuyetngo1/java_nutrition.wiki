@@ -1,5 +1,5 @@
 ### Our cohort came up with app ideas and organised them into categories e.g. civic service, entertainment, dev tools
-### We had a vote on what category we prefer to work on and it was **civic service**
+### Our team had a vote on what category we prefer to work on and it was **civic service**
 
 ![Imgur](https://i.imgur.com/jnanREpl.jpg)
 
@@ -11,7 +11,7 @@
 
 ![Imgur](https://i.imgur.com/EZ7qcpHl.jpg)
 
-### We did a sentiment analysis for which team ideas we wish to work on
+### Our team did a sentiment analysis for which team ideas we wish to work on
 
 ![Imgur](https://i.imgur.com/AeQR0xol.jpg)
 
@@ -19,7 +19,7 @@
 
 ![Imgur](https://i.imgur.com/cBtOy9tl.jpg)
 
-### The apps came down to a **Food Health Checker** and a **Productivity App**. We listed the pros and cons of each app, so that we could have a [Roman Vote](https://cspfastpass.com/2017/11/23/the-roman-voting-technique/).
+### The apps came down to a **Food Health Checker** and a **Productivity App**. Our team listed the pros and cons of each app, so that we could have a [Roman Vote](https://cspfastpass.com/2017/11/23/the-roman-voting-technique/).
 
 ![Imgur](https://i.imgur.com/2DYgp7Fl.jpg)
 

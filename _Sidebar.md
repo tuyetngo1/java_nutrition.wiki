@@ -47,6 +47,8 @@
 </details>
 
 # Project Information
+- [Deciding on an Idea / Pre-Planning](https://github.com/tuyetngo1/java_nutrition/wiki/Deciding-on-an-Idea)
+- [Kick Off](https://github.com/tuyetngo1/java_nutrition/wiki/Kick-Off)
 - [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
 
 # Team Tools
@@ -60,6 +62,7 @@
   - [Sprint #1 (31-09-2019-to-01-10-2019)](https://github.com/tuyetngo1/java_nutrition/wiki/Sprint-%231---(31-09-2019-to-01-10-2019))
 
 # Java-related Technologies
+- [GitHub Workflow](https://github.com/tuyetngo1/java_nutrition/wiki/Github-workflow)
 - JUnit
 - IntelliJ
 - Hamcrest

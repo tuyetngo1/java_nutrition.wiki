@@ -51,6 +51,7 @@
 - [Final Project Goals (Makers)](https://github.com/makersacademy/course/blob/master/final_projects/project_criteria.md)
 - [Kick Off](https://github.com/tuyetngo1/java_nutrition/wiki/Kick-Off)
 - [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
+- [User Stories](https://github.com/tuyetngo1/java_nutrition/wiki/User-stories)
 
 # Team Tools
 - [Pairer](https://www.randomlists.com/team-generator?grp=2&items=Eloise%0ATuyet%0ANatalie%0AParisa)

@@ -16,3 +16,11 @@ ACTION: Determine these before the start of your project
 # Your goals 
 
 ![Imgur](https://i.imgur.com/Z6FjehFl.jpg)
+
+# Team goals
+
+![Imgur](https://i.imgur.com/pRFHEpvl.jpg)
+
+# Team strategies/processes
+
+![Imgur](https://i.imgur.com/uGjO9kdl.jpg)

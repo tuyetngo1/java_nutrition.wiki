@@ -64,7 +64,7 @@
   - [Retro #1 (01-10-09)](https://github.com/tuyetngo1/java_nutrition/wiki/Retro-%231-(01-10-2019))
   - [Retro #2 (04-10-2019 - morning)](https://github.com/ParisaTork/nutrisi/wiki/Retro-%232-(04-10-2019---morning))
 - Sprints
-  - [Sprint #1 (30-09-2019-to-01-10-2019)](https://github.com/tuyetngo1/java_nutrition/wiki/Sprint-%231---(31-09-2019-to-01-10-2019))
+  - [Sprint #1 (30-09-2019-to-01-10-2019)](https://github.com/tuyetngo1/java_nutrition/wiki/Sprint-%231---(30-09-2019-to-01-10-2019))
   - [Sprint #2 (02-10-2019-to-03-10-2019)](https://github.com/ParisaTork/nutrisi/wiki/Sprint-%232--(02-10-2019-to-03-10-2019))
   - [Sprint #3 (04-10-2019 and 07-10-2019)](https://github.com/ParisaTork/nutrisi/wiki/Sprint-%233--(04-10-2019-and-07-10-2019))
 

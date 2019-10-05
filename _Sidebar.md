@@ -50,7 +50,8 @@
 - [Deciding on an Idea / Pre-Planning](https://github.com/tuyetngo1/java_nutrition/wiki/Deciding-on-an-Idea)
 - [Final Project Goals (Makers)](https://github.com/makersacademy/course/blob/master/final_projects/project_criteria.md)
 - [Kick Off](https://github.com/tuyetngo1/java_nutrition/wiki/Kick-Off)
-- [Setup](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
+- [Setup (old)](https://github.com/sebastianchristopher/acebook-ePact/blob/master/README.md)
+- [Setup (new/databases)](https://github.com/ParisaTork/nutrisi/blob/master/README.md)
 - [User Stories](https://github.com/tuyetngo1/java_nutrition/wiki/User-stories)
 
 # Team Tools
@@ -61,8 +62,11 @@
 - Code Reviews
 - Retros
   - [Retro #1 (01-10-09)](https://github.com/tuyetngo1/java_nutrition/wiki/Retro-%231-(01-10-2019))
+  - [Retro #2 (04-10-2019 - morning)](https://github.com/ParisaTork/nutrisi/wiki/Retro-%232-(04-10-2019---morning))
 - Sprints
   - [Sprint #1 (31-09-2019-to-01-10-2019)](https://github.com/tuyetngo1/java_nutrition/wiki/Sprint-%231---(31-09-2019-to-01-10-2019))
+  - [Sprint #2 (02-10-2019-to-03-10-2019)](https://github.com/ParisaTork/nutrisi/wiki/Sprint-%232--(02-10-2019-to-03-10-2019))
+  - [Sprint #3 (04-10-2019 and 07-10-2019)](https://github.com/ParisaTork/nutrisi/wiki/Sprint-%233--(04-10-2019-and-07-10-2019))
 
 # Java-related Technologies
 - [GitHub Workflow](https://github.com/tuyetngo1/java_nutrition/wiki/Github-workflow)

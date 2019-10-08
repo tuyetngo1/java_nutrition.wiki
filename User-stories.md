@@ -1,9 +1,9 @@
 ## Core requirements
-* [ ] [1] User can search an ingredient for its nutritional information. (4)
-* [ ] [1] User can select by macronutrients, e.g. high protein, low carb. (4)
-* [ ] [2] User can sign up. (2)
-* [ ] [2] User can log in/log out. (3)
-* [ ] [2] Macronutrient results should be sorted, e.g. high protein food would be ordered from highest to lowest. (4)
+* [X] [1] User can search an ingredient for its nutritional information. (4)
+* [X] [1] User can select by macronutrients, e.g. high protein, low carb. (4)
+* [X] [2] User can sign up. (2)
+* [X] [2] User can log in/log out. (3)
+* [X] [2] Macronutrient results should be sorted, e.g. high protein food would be ordered from highest to lowest. (4) - Sort of?
 * [ ] [2] User can add ingredients to Favourites list by clicking on a button on the ingredient page. (2) 
 * [ ] [2] User can view Favourites list. (2) 
 * [ ] [2] User can delete item(s) from Favourites list. (2) 
